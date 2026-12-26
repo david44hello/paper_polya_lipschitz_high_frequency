@@ -1,20 +1,22 @@
-# Each Lipschitz Drum Obeys Pólya's (1954) Conjecture at High Enough Frequencies, and One Index Threshold Serves All Convex 3D Bodies
+# Every Drum of Finite Perimeter Obeys Pólya's (1954) Conjecture at High Enough Pitch, and Planar Ones at Every Pitch Once Stretched Enough
 
 **Author:** Dave Goel ([ORCID 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
-**Version:** `v1` (2026-12-26)  
+**Version:** `v2` (2026-12-26)  
 **Permanent record:** https://mathpreprints.org/CFSWV.JFFWN  
-**Preprint (Zenodo, v1):** https://doi.org/10.5281/zenodo.25655099  
+**Preprint (Zenodo, v2):** https://doi.org/10.5281/zenodo.25668187  
 **All versions (Zenodo):** https://doi.org/10.5281/zenodo.25655098
 
 ## Abstract
 
-Pólya conjectured in 1954 that the number of Dirichlet eigenvalues of a domain up to any energy is at most the leading term of Weyl's law. For every bounded nonempty open set with locally one-sided Lipschitz boundary in dimension d ≥ 2, we prove this with strict inequality at all sufficiently high frequencies. The deficit below the Weyl volume term in the counting function is at least a positive dimensional constant times surface area times frequency to the power d - 1. The threshold may depend on the set. For convex bodies in each d ≥ 3, frequency times inradius need only exceed a dimensional constant. In three dimensions one eigenvalue index threshold suffices for all convex bodies, and all positive energies are covered when diameter divided by inradius is sufficiently large. For convex bodies in fixed dimension d ≥ 3 we obtain the full surface coefficient in a one-sided bound as both frequency times inradius and diameter divided by inradius diverge. We also prove all-energy bounds for three-dimensional stacks of convex cylinders under a weighted length condition and for nonempty bounded three-dimensional open sets of finite perimeter, once stretched far enough in a direction whose perpendicular planar sections are almost all convex or empty. In the proof a phase estimate controls the change of transverse operators where the cross-section changes. A strict half-space inequality allows a reduction in phase speed near approximately flat parts of the boundary.
+Pólya conjectured that the number of Dirichlet eigenvalues up to any given energy cannot exceed the volume term in Weyl's law. In every dimension from two onwards, we prove a strict inequality at all sufficiently high frequencies on each open set of finite positive volume and finite perimeter, including unbounded sets. The deficit is at least a positive dimensional constant times the perimeter times the frequency raised to the dimension minus one. For any open planar set of finite positive area and finite perimeter, a sufficiently large stretch in any direction gives strict inequality at every positive frequency. One stretch threshold works for all directions on the given set. For bounded open sets whose parallel sections are almost all convex or empty, we obtain a uniform high-frequency bound under a common enclosure and a positive lower bound on volume, even at infinite perimeter. In three dimensions a sufficiently large stretch normal to these sections works at every positive frequency, with the required stretch depending on the set. For convex bodies in dimensions three and higher, the high-frequency estimate requires only that frequency times inradius exceed a dimensional constant. In three dimensions one eigenvalue index threshold works for all convex bodies. We compare phases across changes of section and estimate the deficit using the volumes that change under translations along and across a chosen axis.
 
 ## Contents
 
-- `paper/polya_lipschitz_high_frequency_v1.pdf`: the paper (v1, 30 pages).
-- `paper/polya_lipschitz_high_frequency_v1.tex`: its LaTeX source.
+- `paper/polya_lipschitz_high_frequency_v2.pdf`: the paper (v2, 85 pages).
+- `paper/polya_lipschitz_high_frequency_v2.tex`: its LaTeX source.
 - `SHA256SUMS`: checksums of the files.
+
+Earlier versions remain available at their tags.
 
 ## License
 
@@ -25,7 +27,7 @@ Pólya conjectured in 1954 that the number of Dirichlet eigenvalues of a domain 
 
 Independent RFC 3161 and OpenTimestamps (Bitcoin blockchain) cryptographic timestamp proofs for each public release:
 
-- **`v1`** — [`timestamps/v1/TIMESTAMP_PROOF.md`](timestamps/v1/TIMESTAMP_PROOF.md) | signed manifest [`timestamps/v1/SHA256SUMS.txt`](timestamps/v1/SHA256SUMS.txt) (3 files: PDF, TeX source, source archive) | RFC 3161 (DigiCert): `2026-12-26 11:45:24 UTC` (verified) | Bitcoin (OpenTimestamps): **Confirmed in Bitcoin block #981689** (`2026-12-26 13:32:07 UTC`)
+- **`v1`** — [`timestamps/v1/TIMESTAMP_PROOF.md`](https://github.com/david44hello/paper_polya_lipschitz_high_frequency/blob/main/timestamps/v1/TIMESTAMP_PROOF.md) | signed manifest [`timestamps/v1/SHA256SUMS.txt`](https://github.com/david44hello/paper_polya_lipschitz_high_frequency/blob/main/timestamps/v1/SHA256SUMS.txt) (3 files: PDF, TeX source, source archive) | RFC 3161 (DigiCert): `2026-12-26 11:45:24 UTC` (verified) | Bitcoin (OpenTimestamps): **Confirmed in Bitcoin block #981689** (`2026-12-26 13:32:07 UTC`)
 
 Each proof certifies its own signed `timestamps/<version>/SHA256SUMS.txt` manifest (distinct from any repository root `SHA256SUMS` file), listing the exact files covered by that release timestamp.
 
