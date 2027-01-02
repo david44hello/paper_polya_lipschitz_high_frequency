@@ -1,0 +1,24 @@
+{
+  "challenge_module": "RegistryChallenge",
+  "solution_module": "DrumProof",
+  "theorem_names": [
+    "DrumProof.Paper.eccentric",
+    "DrumProof.Paper.surface_asymptotic",
+    "DrumProof.Paper.surface_uniform",
+    "DrumProof.Paper.lipschitz",
+    "DrumProof.Paper.high_rank",
+    "DrumProof.Paper.finite_perimeter",
+    "DrumProof.Paper.stack_bounds",
+    "DrumProof.Paper.uniform_stacks",
+    "DrumProof.Paper.directional",
+    "DrumProof.Paper.fixed_stretch",
+    "DrumProof.Paper.uniform_stretch",
+    "DrumProof.Paper.planar_stretch"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
