@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2027-01-02 01:51:24 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: 41c97440268f64360868b99d5d30f96da1d1399f92dce767a741bbd775147967
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2027-01-02 01:51:23 UTC (signed by DigiCert, serial 0xF05B320FCE610777110364CAA3A37C37; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2027-01-02 01:51 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #982698 at 2027-01-02 02:06:20 UTC (block hash 00000000000000000001d1d836be46ac6847dc873092f46e1e7e724c8f2f70ff; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -814,7 +814,7 @@ Certified Files & Exact SHA-256 Fingerprints
 Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 41c97440268f64360868b99d5d30f96da1d1399f92dce767a741bbd775147967) at 2027-01-02 01:51:23 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 41c97440268f64360868b99d5d30f96da1d1399f92dce767a741bbd775147967) — Pending Bitcoin confirmation — submitted 2027-01-02 01:51 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 41c97440268f64360868b99d5d30f96da1d1399f92dce767a741bbd775147967) — Confirmed in Bitcoin block #982698 at 2027-01-02 02:06:20 UTC (block 00000000000000000001d1d836be46ac6847dc873092f46e1e7e724c8f2f70ff).
 
 How Anyone Can Independently Verify This Proof
 ----------------------------------------------
